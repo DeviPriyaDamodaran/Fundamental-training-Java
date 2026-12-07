@@ -1,0 +1,27 @@
+A. Linear Search
+
+for  i = 0 to patients.length - 1
+if  patients[i].patientID == targetID
+return i
+end  if
+end for
+
+return -1
+
+B. Binary Search
+
+low = 0
+high = patients.length - 1
+
+while low <= high
+mid = (low + high) / 2
+if patients[mid].patientID == targetID
+return mid
+else if patients[mid].patientID < targetID
+low = mid + 1
+else
+high = mid - 1
+
+return -1
+
+C. 
