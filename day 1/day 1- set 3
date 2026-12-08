@@ -5,14 +5,12 @@ if  patients[i].patientID == targetID
 return i
 end  if
 end for
-
 return -1
 
-2. Binary Search
+Binary Search
 
 low =0
-high =patients.length - 1
-
+high =patient.length - 1
 while low <= high
 mid =(low + high)/2
 if patients[mid].patientID ==targetID
@@ -24,5 +22,88 @@ high = mid-1
 
 return -1
 
+2. Selection sort
 
+start
+read the appointment records
+find the total number of appointments
+select the first appointment as the minimum
+compare its urgency with the remaining appointments
+if urgency is equal, compare arrival times
+identify the appointment with the highest priority
+swap it with the current appointment
+repeat the process for all appointments
+display the sorted appointments
+stop
 
+Quick sort
+
+start
+read the appointment records
+select the last appointment as the pivot
+compare all appointments with the pivot
+place higher-priority appointments before the pivot
+place lower-priority appointments after the pivot
+place the pivot in its correct position
+repeat quick sort on the left and right partitions
+display the sorted appointments
+stop
+
+3. Detecting double booked slots using hashset
+
+start
+create an empty hashset
+read the patient id and slot id
+combine patient id and slot id into a unique key
+check whether the key already exists
+if it exists, reject the booking
+otherwise, insert the key into the hashset
+confirm the appointment
+stop
+
+Why list can't be used?
+
+A list requires scanning elements one by one to find an existing booking.
+Searching takes O(n) time.
+With thousands of bookings, checking every new appointment becomes slow.
+A HashSet provides average O(1) search and insertion.
+
+4. Queue - walk in token system
+
+start
+create an empty queue
+initialize front and rear
+insert the new patient at the rear
+check whether the queue is empty
+remove the patient from the front
+display the patient being attended
+repeat until the queue becomes empty
+stop
+
+Stack - recent patients viewed
+
+start
+create an empty stack
+initialize top as -1
+push the viewed patient onto the stack
+update the top position
+check whether the stack is empty
+pop the most recently viewed patient
+display the patient details
+repeat when required
+stop
+
+5. DP to find max appointments
+
+Read all appointment start times and end times.
+Sort the appointments based on ending time.
+Create a DP array and initialize all values to zero.
+Consider each appointment one by one.
+Find the last appointment that does not overlap with the current appointment.
+Calculate the maximum number of appointments by:
+- Including the current appointment.
+- Excluding the current appointment.
+Store the maximum value in the DP array.
+DP[i] = max(DP[i-1], 1 + DP[p(i)])
+Repeat until all appointments are processed.
+Return the final DP value.
