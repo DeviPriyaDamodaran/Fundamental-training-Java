@@ -2,8 +2,8 @@ set 3
 
 1. Linear Search
 
-for  i = 0 to patients.length - 1
-if  patients[i].patientID == targetID
+for  i=0 to patients.length -1
+if  patients[i].patientID==targetID
 return i
 end  if
 end for
