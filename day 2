@@ -1,23 +1,24 @@
-E-Commerce Catalogue and Traffic Analysis
+set 1 - E-Commerce Catalogue and Traffic Analysis
 
 1. BST
 
-create an empty bst.
+create an empty binary search tree.
 insert 15 product categories based on alphabetical order.
-place smaller values on the left and larger values on the right.
-search by comparing the target with the current node.  
-perform inorder traversal (left root right)
-perform preorder traversal (root left right)
-perform postorder traversal (left right root)
+Tehn place smaller values on the left and larger values on the right.
+search by comparing the target with the current node. 
+Repeat until you find the target
 
-2. Hashtable for with chaining for SKU Lookup
+perform inorder traversal (left root right), perform preorder traversal (root left right),perform postorder traversal (left right root)
+Print these values.
 
-create an empty hash table with a fixed size and empty buckets.
-define a hash function to convert an sku into an index.
-insert the sku and its product details into the selected bucket.
-if multiple skus produce the same index and collide, store them in the same bucket using a list.
-to search for an sku, calculate its hash index.
-visit and compare each sku in that bucket with the required sku.
+2. Hashtable for with chaining for SKU(sstock keeping units) Lookup
+
+create an empty hash table with empty buckets.
+define a hash function to convert sku into an index.
+Select the bucket and insert the sku and its product details into it.
+if multiple skus has the same index and collide,store them in the same bucket.
+to search for an sku, we should calculate its hash index.
+visit and compare each sku in that bucket with the targeted sku.
 return the product details if a match is found.
 
 repeat the same operation and generate 100,000 sample skus
@@ -25,29 +26,27 @@ measure lookup time using the time module.
 
 3. Graph for microservice deployment
 
-represent microservices as vertices.
-represent dependencies as directed edges.
+represent microservices as vertices and dependencies as edges with direction.
 calculate the indegree of each vertex.
-add zero-indegree vertices to a queue.
+In a queue,add zero-indegree vertices.
 process vertices using bfs and update indegrees.
 display the deployment order.
-if some vertices remain, detect a circular dependency.
   
 4. Sliding Window for peak traffic
 
-store requests-per-minute data as hourly totals.
+store requests per minute data as hourly totals.
 set the window size to three hours.
-calculate the first three-hour sum.
-slide the window by subtracting the outgoing value and adding the incoming value.
+calculate the first sum.
+slide the window by subtracting the outgoing value and add the incoming value.
 update the maximum sum.
-display the busiest three-hour period.
+display the busiest three hour window period.
 
 5. Two pointers for gift card matching
 
 take a sorted list of order values.
 initialize left and right pointers.
-calculate the sum of both values.
+calculate the sum of both values in left and right pointers.
 if the sum matches the target, display the pair.
-if the sum is smaller, move left forward.
+if the sum is smaller, move left forwards.
 if the sum is larger, move right backward.
-repeat until both pointers meet.
+repeat until both pointers meet at same place.
