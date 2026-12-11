@@ -1,0 +1,99 @@
+set 2 - Airline Web Check in
+
+1. Team capacity
+  team capacity = no. of members*working days*focus factor
+  =6*8*0.7
+  =33.6
+  Each working day has 8 hrs=33.6*8 =268.8 hrs
+
+2. Sprint Goal
+  Enable passengers to complete the web check-in process by retrieving their booking details, entering passenger information,
+  and generating their boarding passes, while temporarily excluding payment-dependent seat upgrades.
+
+  User stories:
+  US 1: View booking details using booking ref and passenger information
+  US 2:Enter and update passener details for check in
+  US 3:Verify passener and flight eligibility
+  US 4: confirmation
+  US 5: Generate and download the boarding pass after check in
+
+  Definition of Ready (DoR) 
+  US 1:Acceptance criteria, API Dependency, Passenger details format
+  US 2:Required details of passenger, editing permissions, acceptenc criteria
+  US 3:Eligibility rules, check in window,Flight data and acceptance criteria
+  US 4:Informations should be displayed before confirmation, Acceptance criteria
+  US 5: Boarding pass details, required check in data, generation format and acceptance criteria
+    
+3. Impediment Log
+
+  Impediment ID- 1
+  Description- Payment gateway sandbox required for the seat udgrade story is unavailable
+  Impact- Developers cannot complete te payment integration and test, story will be blocked
+  Owner- Scrum master
+  escalation path- Support team -> Project manager
+  Expected resolution- confirmation from the payment provider
+    
+Actions Taken by the Scrum Master
+
+1. Identify and record the sandbox outage as an impediment.
+2. Contact the payment-gateway support team to report the issue.
+3. Escalate the issue to the technical team if it is still not resolved
+4. Escalate to the Product Owner to assess the impact on the sprint.
+5. Explore temporary solutions
+6. Help the team continue working on stories that do not depend on the payment gateway.
+7. revise the plan if the problem remains unresolved and communicate the updates with the team.
+
+3. Backlog Refinement Report
+
+    Top Five Stories for the Next Sprint
+    US 1:View available seats
+    US 2:Select preferred seats
+    US 3:Online payment
+    US 4:Upgrade seats
+    US 5: Check in conformaton notification
+
+Refinement Discussion
+The seat-upgrade story is identified as oversized because it includes multiple activities:
+- Displaying available upgrade options.
+- Selecting a preferred seat.
+- Processing payment.
+- Confirming the seat upgrade.
+
+The team decides to split the story into smaller pieces.
+The original 13-point story is now divided into four smaller stories with a 
+combined estimate of 13 points.
+
+4. Sprint Review and Async Stand-up Report
+
+Sprint Review Agenda
+1. Welcome and introduction - 5m
+2. Review spront goal - 5m
+3. Demonstrate user stories that are completed - 20m
+4. Review acceptance criteria
+5. Discuss imcomplete work
+6. Collect feedbacks
+
+5. Sprint Demonstration Script
+Welcome everyone. Today, we will demonstrate the completed features of the airline web 
+check-in application. Our sprint goal was to enable passengers to complete the essential 
+check-in process, excluding the payment-dependent seat-upgrade functionality.
+Action:
+Open the passenger information section.
+Enter the required details.
+Attempt to submit incomplete information.
+
+Acceptance criteria:
+The system accepts valid passenger information.
+The system displays validation errors for missing or invalid mandatory fields.
+  
+6. Written Asynchronous Stand-up
+
+Yesterday: Completed the booking details screen.
+Today: Integrating booking details with the frontend.
+Blockers: None.
+
+Comparing asyncrhronous stand up with live stand up
+An asynchronous stand-up is suitable for distributed teams working across different 
+time zones because it provides flexibility and written records of progress and blockers.
+A live stand-up allows faster clarification and direct discussion while the flexibility 
+is very less..
